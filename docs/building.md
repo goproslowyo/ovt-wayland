@@ -10,7 +10,7 @@ CI builds from it.
 | Bazzite image | `ghcr.io/ublue-os/bazzite:stable`, Fedora 44 RPMs | `ghcr.io/goproslowyo/bazzite-ovt`, tags `latest` and `YYYYMMDD` |
 | Fedora COSMIC Atomic image | `quay.io/fedora-ostree-desktops/cosmic-atomic:45`, Fedora 45 RPMs | `ghcr.io/goproslowyo/fedora-cosmic-ovt`, tags `latest`, `45` and `YYYYMMDD` |
 | RPMs for Fedora 43, 44 and 45 | Fedora's `open-vm-tools` source rpm for that release | [Releases](https://github.com/goproslowyo/ovt-wayland/releases) |
-| .debs for Debian 13, testing and sid, and Ubuntu 24.04 and 26.04 | upstream 13.1.0 source with Debian's packaging | [Releases](https://github.com/goproslowyo/ovt-wayland/releases) |
+| .debs for Debian 13, testing and sid, and Ubuntu 24.04, 26.04 and 26.10 | upstream 13.1.0 source with Debian's packaging | [Releases](https://github.com/goproslowyo/ovt-wayland/releases) |
 | Arch Linux package `open-vm-tools-wayland` | upstream 13.1.0 source with Arch's PKGBUILD | [Releases](https://github.com/goproslowyo/ovt-wayland/releases) |
 
 CI publishes packages only as GitHub release assets. There is no dnf

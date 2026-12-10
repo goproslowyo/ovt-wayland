@@ -17,6 +17,7 @@ the version:
 | Debian unstable (sid) | `~debian.sid` |
 | Ubuntu 24.04 | `~ubuntu24.04` |
 | Ubuntu 26.04 | `~ubuntu26.04` |
+| Ubuntu 26.10 | `~ubuntu26.10` |
 
 GitHub may show the `~` as a `.` in the download name. apt reads the version
 from inside the file, so the name does not matter.
@@ -79,13 +80,14 @@ VMware VM, so the test does not run it. It does not start a desktop session.
 | `debian:unstable` with `DISTRO_TAG=debian.sid` | `2:13.1.0-100ovtwayland1~debian.sid` |
 | `ubuntu:24.04` | `2:13.1.0-100ovtwayland1~ubuntu24.04` |
 | `ubuntu:26.04` | `2:13.1.0-100ovtwayland1~ubuntu26.04` |
+| `ubuntu:26.10` | `2:13.1.0-100ovtwayland1~ubuntu26.10` |
 
-Ubuntu 26.10 (`ubuntu:devel`) does not build yet. It has GTK 4.24 with
-gtkmm 4.22, and gtkmm's `gdkmm/cursor.h` declares `GdkCursorClass`, which
-GTK 4.24 now defines itself, so every file that includes `gtkmm.h` fails.
-Stock open-vm-tools built with GTK4 fails the same way. Ubuntu's own package
-builds with GTK3. Debian sid has GTK 4.24 with gtkmm 4.24 and builds, so 26.10
-should build once it gets gtkmm 4.24.
+Ubuntu 26.10 has GTK 4.24 with gtkmm 4.22. Upstream gtkmm 4.22 declares
+`GdkCursorClass` in `gdkmm/cursor.h`, which GTK 4.24 now defines itself, so
+every file that includes `gtkmm.h` fails. Ubuntu's gtkmm 4.22.0-1ubuntu1
+carries a fix for that
+([Launchpad bug 2169817](https://bugs.launchpad.net/ubuntu/+source/gtkmm4.0/+bug/2169817)),
+and 26.10 builds with it.
 
 ## Sources
 

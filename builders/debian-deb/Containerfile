@@ -9,8 +9,8 @@
 #       --build-arg BASE=ubuntu:24.04 --output type=local,dest=out .
 #
 # BASE is a Docker Hub library image. Tested with debian:trixie (13),
-# debian:testing, debian:unstable, ubuntu:24.04 and ubuntu:26.04.
-# ubuntu:devel (26.10) fails until it has gtkmm 4.24, see README.md.
+# debian:testing, debian:unstable, ubuntu:24.04, ubuntu:26.04 and
+# ubuntu:26.10.
 #
 # Every download is checked against a SHA-256 pinned below, and the build
 # stops if a patch fails to apply or the plugin lacks a patched log string.
