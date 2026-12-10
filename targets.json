@@ -35,6 +35,11 @@
       "name": "ubuntu-26.04",
       "base": "ubuntu:26.04",
       "distro_tag": ""
+    },
+    {
+      "name": "ubuntu-26.10",
+      "base": "ubuntu:26.10",
+      "distro_tag": ""
     }
   ],
   "images": [
